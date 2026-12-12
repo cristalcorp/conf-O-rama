@@ -4,12 +4,21 @@
     "include": ["~/.config/waybar/config"],
     "modules-left":   ["hyprland/workspaces", "hyprland/window"],
     "modules-center": ["mpris"],
-    // Laptop: workspace numbers instead of icons (full module copied from modules.json, without format-icons)
+    // Laptop: own icons, matching its autostart (hyprland.lua): 1 browser, 2 terminal, 3 music, 4 notes
+    // (the desktop, modules.json, has 3 notes, 4 music)
     "hyprland/workspaces": {
         "on-click": "activate",
         "active-only": false,
         "all-outputs": true,
-        "format": "{id}",
+        "format": "{icon}",
+        "format-icons": {
+            "1": "\uf0ac",
+            "2": "\uf120",
+            "3": "\uf025",
+            "4": "\uf249",
+            "5": "\uf11b",
+            "6": "\uf008", "7": "7", "8": "8", "9": "9", "10": "10"
+        },
         "persistent-workspaces": { "*": [1, 2, 3, 4, 5, 6] }
     }
 }
